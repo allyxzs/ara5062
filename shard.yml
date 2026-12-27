@@ -1,0 +1,10 @@
+name: ara5062
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Animated Shorts Chronicler — animated shorts chronicler with timeline, milestones, notes and retrospective (ARA 5062, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara5062:
+    main: src/main.cr
